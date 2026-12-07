@@ -26,7 +26,6 @@ Porciones: **4**
 - 1 1/2 cucharadas de consomé de pollo en polvo
 - 1 1/2 cucharadas de fécula de maiz
 - 1/2 taza de agua
-
 # Preparación
 ---
 ## Tortitas
@@ -36,7 +35,6 @@ Porciones: **4**
 4. Agrega poco a poco el pollo con los granos de elote y mezcla de forma envolvente.
 5. Calienta el aceite, forma las tortitas y frielas por ambos lados hasta que doren.
 6. Escurre con papel absorbente para retirar el exceso de grasa.
-
 >[!note]  Se pueden hacer solo las tortitas, sin la salsa y condimentar la mezcla del pollo.
 ## Salsa
 1. Calienta la margarina y fríe la cebolla hasta que esté transparente.
@@ -44,6 +42,3 @@ Porciones: **4**
 3. Licua la mezcla anterior con la carnation, la media crema, el consomé, la fecula de maiz y el agua.
 4. Calienta la salsa hasta que espese ligeramente, movimiendo constantemente para evitar que se pegue.
 5. Baña las tortitas con la salsa.
-
-
-

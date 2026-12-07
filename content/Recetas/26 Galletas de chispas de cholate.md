@@ -18,7 +18,6 @@ Porciones: **6**
 - 1 taza de chispas de chocolate
 - Papel para encerar
 - Horno precalentado a 180º C
-
 # Preparación
 ---
 1. Bate la mantequilla hasta que esponje.

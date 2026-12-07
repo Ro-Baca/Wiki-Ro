@@ -21,7 +21,6 @@ Porciones: **4**
 - 1 aguacate **cortado en cubos**
 - 1 chile pasilla **frito y cortado en rodajas**
 - 1 envase de media crema
-
 # Preparación
 - Prepara los chiles pasilla.
 - Corta los jitomates, el queso, el aguacate.

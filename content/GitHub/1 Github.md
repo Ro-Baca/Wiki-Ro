@@ -3,12 +3,13 @@ title: Github
 tags:
   - Github
 noteOrder: "1"
+draft: false
 ---
 # ¿Qué es?
 ---
 [Github](https://github.com/) es una plataforma en la nube que utiliza el sistema Git para alojar proyectos de software. Es como una red social para desarrolladores donde en lugar de fotos, compartes versiones de tu código.
 
-![[Guthub_logo.png]]
+![[Guthub_logo.png|304]]
 # ¿Cómo funciona?
 ---
 Se basa en el control de versiones. Permite que varias personas trabajen en el mismo archivo sin sobrescribir el trabajo de los demás, manteniendo un historial de cada cambio realizado.
@@ -53,7 +54,19 @@ GitHub funciona mediante *Snapshots*. En lugar de guardar diferentes archivos co
 
 - **README.md:** Es la portada del proyecto, escrita en [[Markdown]], donde explicas qué hace tu código y cómo se usa.
 
+# Variaciones
+---
+**Gitdiagram:** Te abre un portal donde el proyecto de github se disecciona en un diagrama a bloques, también te entrega una explicación simplificada del proyecto y un video interactivo. 
+
+**Gitreverse:** Te entrega un prompt para que puedas replicar el repositorio con un modelo de IA.
+
+**Gitingest:** Te entrega la estructura del proyecto y un archivo md con todo el contenido del mismo.
+
+**gitmcp.io:** convierte tu repositorio en un MCP, esencialmente haciendo una conexión entre un agente IA y el proyecto para leerlo cuando lo necesita.
 # Referencias
 ---
 https://docs.github.com/es/get-started/start-your-journey/about-github-and-git
 https://www.encryptionconsulting.com/education-center/what-is-sha/
+
+
+

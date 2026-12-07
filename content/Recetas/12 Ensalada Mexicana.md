@@ -27,7 +27,6 @@ Porciones: **4**
 - 2 cucharadas de salsa inglesa
 - 4 dientes de ajo **picados finamente y fritos**
 - 3 piezas de chile serrano **picados en cubos y fritos**
-
 # Preparación
 ---
 ## Ensalada

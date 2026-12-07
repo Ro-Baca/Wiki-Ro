@@ -28,7 +28,6 @@ Porciones: **4**
 - 2 jitomates, sin semilla y cortados en cubos pequeños
 - 1/2 cebolla morada, picada finamente
 - 3 piezas de chile en vinagre **cortadas en rodaje**
-
 # Preparación
 ---
 1. Frie y pica el tocino.

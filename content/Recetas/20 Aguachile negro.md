@@ -22,7 +22,6 @@ Porciones: **4**
 - 4 ramas de cilantro **desinfectado y picado finamente**
 - 1 taza de poro **fileteado y frito**
 - 1 paquete de galletas saladas (186 g)
-
 # Preparación
 ---
 1. Limpia  y corta los camarones.

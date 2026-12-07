@@ -17,7 +17,6 @@ Porciones: **6**
 - 2 piezas de chile serrano **cortado en rodajas**
 - 5 ramas de cilantro **desinfectado y picado finamente**
 - 2 tazas de arroz blanco cocido
-
 # Preparación
 ---
 1. Corta los champiñones, el jitomate, el chile y el cilantro.

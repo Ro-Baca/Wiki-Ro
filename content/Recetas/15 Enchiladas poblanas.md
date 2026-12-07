@@ -28,7 +28,6 @@ Porciones: **4**
 - 10 ramas de cilantro **desinfectado y picado finamente**
 - 1/2 cebolla **cortada en rodajas**
 - 1 envase de media crema refrigerada
-
 # Preparación
 ---
 ## Salsa

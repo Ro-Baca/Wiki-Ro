@@ -1,5 +1,5 @@
 ---
-title: Mexico pŕimavera
+title: Mexico primavera
 draft: true
 ---
 >[!quote]
@@ -35,19 +35,7 @@ En aquellos años se consideró la adopción de los cerezos en México, por lo q
 
 El tiempo ha difuminado algunos detalles de la solicitud del presidente y su ejecución, pero hoy las jacarandas se alzan entre la vegetación de la ciudad como un frondoso dosel que anuncia la llegada de la primavera.
 
-
 ---
-## Sanshiro Matsumoto
-Un día 1910 un joven salió de Japón rumbo a México en busca del padre que 13 años atrás los abandonó a él y a su madre con la promesa volver. Este evento familiar fue el origen de los árboles de jacarandas en México, el momento responsable de que todos los meses de marzo y abril las calles de la capital mexicana se tiñan de azul violáceo que dejan sus flores.
-
-El muchacho se llamaba Sanshiro Matsumoto. Es probable que cuando llegó no le fuera difícil encontrar a su padre, Tatsugoro Matsumoto, ya que éste había sido el creador de un majestuoso jardín con lago artificial en el Palacio de Cristal para festejar el centenario de la Independencia de México, convirtiéndose en el jardinero favorito del porfiriato.
-
-Sanshiro ayudó a su padre a asentar las bases administrativas de un sólido negocio de jardinería en la capital del país. La empresa próspero, pese a que la Revolución Mexicana empezaba.
-
-entre 1920 y 1924, cuando los álgidos momentos del conflicto armado habían pasado, el maestro jardinero propuso al presidente Álvaro Obregón sembrar árboles de jacarandas en las vialidades principales de la ciudad, y el permiso le fue concedido.
-
----
-
 ## Fin
 esta especie que puede alcanzar hasta veinte metros de altura fue recomendada por su preciosa copa y follaje, pero sobre todo por sus flores de color violeta que, al igual que el cerezo, estallan cada primavera en racimos apretados en la punta de las ramas. Matsumoto indicó además que no habría impedimento climatológico alguno y que, ante la ausencia de lluvia, la flor duraría lo suficiente para ser apreciada.
 
@@ -75,14 +63,16 @@ La iniciativa fue bien acogida y al poco tiempo las jacarandas fueron reproducid
 - **Jacarandas:** Hablar de las caracteristicas de las Jacarandas, de su color, de su sentimiento en Mexico
 - **Conclusión:** Cerrar con una reflexión de lo que significa ser Mexicano, mencionar que un mexicano nace donde se le da la gana y que todo esto es gracias a un japonés.
 
-## Introducción
+## Manuscrito
 
-Los arboles de Sakura son uno de los simbolos mas reconocibles de la cultura Japonesa, aunque solo sucede una vez al año durante la primavera, estos arboles pintan de rosa la isla nipona, evento que provoca apreciar lo bella y efímera que puede ser la vida.
+Cada primavera, Japón se transforma cuando los cerezos florecen y tiñen de rosa los parques. Al ver este paisaje, me resulta imposible no pensar en la Ciudad de México, donde por estas mismas fechas ocurre un fenómeno parecido: las avenidas se cubren de color morado proveniente de los pétalos del árbol de jacaranda. Y todo gracias a uno de los primeros inmigrantes japoneses en llegar a América Latina. 
 
-En la ciudad de México tenemos algo similar ya que durante las mismas fechas las calles adquieren un color morado lavanda proveniente de los pétalos del árbol de Jacarandas. Y todo gracias a uno de los primeros inmigrantes japoneses en llegar a América Latina como un hombre libre.
+La historia comienza en 1888, cuando Tatsugorō Matsumoto, un talentoso paisajista que había trabajado en los jardines del Palacio Imperial, fue contratado por un empresario peruano para diseñar el primer jardín japonés en Sudamérica. Para 1896, Matsumoto había recorrido buena parte del continente y generado una gran reputación. 
 
-Todo comienza en 188 cuando Matsumoto Tatsuguro, un habilidoso arquitecto  paisajista que había trabajado para el Palacio Imperia, es contratado por un empresario de origen Peruano para crear el primer jardín Japonés en América del Sur. Para 1896, ya había recorrido gran parte de Sudamerica y creando una reputación por sus hermosos trabajos, Matsumoto llega a México para trabajar en la hacienda de Don José Landero y Cos, en el estado de Hidalgo. Con el embellecimiento de los jardines que logró en este lugar, se hizo de buena reputación y fue así que, finalmente se estableció en la Capital, donde el propio presidente Porfirio Díaz solicitó que se hiciera cargo de la residencia presidencial en Chapultepec, y del bosque que la rodeaba.
+Ese mismo año llegó a México, contratado por José Landero y Cos para embellecer su hacienda en el estado de Hidalgo. Pronto, su trabajo llamó la atención en la capital y el presidente Porfirio Díaz lo contrató para hacerse cargo de los jardines de la residencia presidencial en el Castillo de Chapultepec. Incluso después del exilio de Porfirio Díaz, la carrera de Matsumoto no terminó; el siguiente presidente, Francisco I. Madero, respaldó a “Don Moto”, como lo llamaban con cariño, quien decidió permanecer en el país.
 
-Tras la renuncia de Porfirio Díaz la carrera de Matsumoto en México no termino, el mandatario Francisco I. Madero respaldó el trabajo de “don Moto”, como le decía de cariño y este se mantuvo trabajando para los posteriores regentes del país; durante el mandato del presidente Pascual Ortiz Rubio; entre 1930 y 1932, Don Moto recibió el encargo de plantar en la capital ”cerezos japoneses” como símbolo de amistad entre los dos países, igual que había sucedido en Washington en 1912. La respuesta del experto fue contundente, pues el florecimiento del árbol de cerezo requiere un cambio de temperatura mas brusco del que ofrecía la Ciudad de México, sin embargo, gracias a su experiencia en Sudamérica, aconsejó traer un árbol que podría reproducirse en sus viveros sin mucha dificultad: la _Jacaranda mimosifolia_.
+Entre 1930 y 1932, el presidente Pascual Ortiz Rubio encargó plantar cerezos japoneses en la Ciudad de México, inspirado en los árboles que Japón había obsequiado a Washington D.C. años atrás como símbolo de amistad. Sin embargo, Matsumoto determinó que esto no era posible, ya que, para florecer el cerezo necesita un marcado frío invernal antes del intenso calor de primavera, un contraste que el clima de la capital mexicana no ofrece. Gracias a su experiencia en Sudamérica, propuso una alternativa que podía reproducir en sus viveros: la _Jacaranda mimosifolia_.
 
-El tiempo ha difuminado algunos detalles de la solicitud del presidente y su ejecución, pero hoy las jacarandas se alzan entre la vegetación de la ciudad como un frondoso dosel que anuncia la llegada de la primavera.
+Originaria de Sudamérica, la jacaranda es un árbol de rápido crecimiento que alcanza hasta veinte metros de altura. Al igual que el cerezo, pierde sus hojas hacia el final del invierno y, al llegar la primavera, sus ramas desnudas estallan en racimos de flores violetas, cuyo tono proviene de las antocianinas, el mismo pigmento presente en las dalias, flor nacional de México.
+
+Aunque el paso del tiempo ha difuminado algunos de los detalles exactos de la plantación, desde hace casi un siglo los árboles de jacaranda forman un dosel violeta sobre la Ciudad de México cada primavera, mientras que las calles de Japón se pintan de rosa al otro lado del mundo; dos hermosos paisajes que crean una conexión especial entre las culturas de Japón y México.

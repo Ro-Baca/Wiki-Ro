@@ -19,7 +19,6 @@ Porciones: **4**
 - 1 cucharada de ajonjolí **tostado**
 - 1 cucharada de cebollín **desinfectado y picado finamente**
 - 1/2 taza de poro **frito**
-
 # Preparación
 ---
 1. Corta todos los ingredientes.
@@ -30,6 +29,5 @@ Porciones: **4**
 6. Agrega el huevo, el arroz, la salsa maggi y mezcla hasta integrar.
 7. Cocina por unos minutos más.
 8. Decora con el ajonjolí, el cebollin y el poro frito.
-
 >[!info]  El yakimeshi se hace en los hogares japoneses con el arroz cocinado al vapor que sobra de otras preparaciones, al guardarlo en el refrigerador el arroz se seca y queda con la consistencia perfecta para hacerlo frito y complementarlo con verduras, huevo, camaron, jengibre y soya. Esto lo hace muy nutritivo al tener todos los grupos alimenticios.El yakimeshi se hace en los hogares japoneses con el arroz cocinado al vapor que sobra de otras preparaciones, al guardarlo en el refrigerador el arroz se seca y queda con la consistencia perfecta para hacerlo frito y complementarlo con verduras, huevo, camaron, jengibre y soya. Esto lo hace muy nutritivo al tener todos los grupos alimenticios.
 

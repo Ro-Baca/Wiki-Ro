@@ -2,14 +2,14 @@
 title: Home
 ---
 
-> [!abstract] Paginas personales
+
+
+> [!abstract]- Paginas personales
 > [Github Ro-Baca](https://github.com/Ro-Baca?tab=repositories)
 > 
 > [Notion Ro](https://www.notion.so/Home-292030826693809b9c37d1cf972e3cb5)
 
-
-
-> [!abstract] Servidor
+> [!abstract]- Servidor
 >[Servidor](https://server.robertobadillobaca.com/#/)
 > 
 >[Archivos](https://files.robertobadillobaca.com/)

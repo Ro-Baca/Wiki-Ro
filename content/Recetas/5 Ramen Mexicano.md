@@ -27,7 +27,6 @@ draft: false
 2. Aplastar los ajos **sin pelar!**
 3. Cortar el tallo de Cebollines en trozos grandes (lo mas blanco)
 4. Calentar 1 taza de aceite a fuego alto, una vez que saque humo apagamos el fuego y vertemos los aromáticos.
-
 ## 2. Toppings
 ---
 Los toppings pueden ser lo que quieras y tengas a la mano.
@@ -35,13 +34,11 @@ Los toppings pueden ser lo que quieras y tengas a la mano.
 1. Coser los huevos por 10 minutos en agua hirviendo.
 2. Cortar en rodajas pequeñas los rábanos, los champiñones y la parte verde de los cebollines.
 3. Calentar una sartén honda con aceite, salpimentar el pollo y los champiñones, cocinar en el sartén el pollo, 5 minutos cada lado y los champiñones solo los primeros 5 minutos.
-
 ## 3. Caldo
 ---
 1. Agregar 2 tazas de agua a la sartén sucia y caliente, así soltará lo que quedo del pollo y los champiñones.
 2. Agregar el sobre de sabor de los fideos.
 3. Cocinar las hojas de mostaza por 3 minutos.
-
 ## 4. Fideos
 ---
 1. Agregar los fideos al caldo, esparcir sin romper y cocinar por 3 minutos.
@@ -50,7 +47,6 @@ Los toppings pueden ser lo que quieras y tengas a la mano.
 ---
 Esta es la fuente del **Umami**
 - Agregar Azúcar, Soya y Vinagre y mezclar. 
-
 # Servir
 
 Al plato con el Tare agregar 1 cucharada del aceite aromático, después los fideos, el caldo y finalmente los toppings.

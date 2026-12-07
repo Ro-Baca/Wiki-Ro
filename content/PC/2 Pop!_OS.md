@@ -140,3 +140,4 @@ O como alternativa siempre puedes intentar reinstalar el paquete por si fallo al
 flatpak install --reinstall flathub ApplicationID
 ```
 
+

@@ -3,6 +3,7 @@ title: PDForge
 tags:
   - software
 noteOrder: "3"
+draft: true
 ---
 # PDForge
 PDForge is a fast, lightweight, and offline desktop application for PDF manipulation. It provides 9 tools in a clean interface with no unknown uploads or information tracking.

@@ -19,7 +19,6 @@ Porciones: **4**
 - 1/4 taza de chicaros
 - 1 zanahoria **cortada en cubos pequeños**
 - 1/4 taza de granos de elote amarillo
-
 # Preparación
 ---
 1. Calienta el aceite y fríe el arroz moviendo constantemente hasta que dore ligeramente.
@@ -29,7 +28,5 @@ Porciones: **4**
 5. Añade los chicaros, la zanahoria, los granos de elote.
 6. Tapa y cocina a fuego bajo de 20 a 25 minutos, o hasta que este tierno el arroz.
 7. Deja reposar unos minutos.
-
 >[!note]- Note
 >Durante la cocción, tapa el arroz con un pedazo de plastico, para mantener la humedad y se cocine mas rapido.
-

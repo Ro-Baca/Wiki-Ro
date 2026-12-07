@@ -3,6 +3,7 @@ title: ¿Cómo aprender?
 tags:
   - videojuego
 noteOrder: "1"
+draft: true
 ---
 
 

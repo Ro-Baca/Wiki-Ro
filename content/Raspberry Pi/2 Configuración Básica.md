@@ -47,32 +47,39 @@ La RaspberryPi requiere instalarle un sistema operativo:
 # Configurar Multiples redes
 ___
 
-Para conectarte a multiples redes puedes usar otra herramienta **NetworkManager TUI**. Una vez que estés conectado por ssh, usa el comando `sudo nmtui`, esto abrirá una interfaz gráfica con la que podrás configurar la reed que desees.
-
-Si es necesario puedes forzar un nuevo escaneo usando el comando 
+Primero debes asegurarte de que la comunicación de la ras no tiene un "soft block"
 ```Bash
+nmcli radio wifi on
+sudo rfkill unblock wifi
+sudo rfkill unblock bluetooth
+sudo systemctl restart bluetooth
 sudo nmcli device wifi rescan
 ```
+
+Forzando un nuevo escaneo al final
 
 Después puedes mostrar la lista de las redes encontradas usando 
 ``` Bash 
 nmcli device wifi list
 ``` 
-con esto puedes volver a ejecutar nmtui o conectar a la red directamente usando 
+
+con esto puedes conectarte a la red directamente usando 
 ``` Bash
 sudo nmcli device wifi connect "NOMBRE_DE_RED" password "CONTRASEÑA_DE_RED"
 ``` 
 
 >[!note] Asegúrate de mantener las comillas `"` envolviendo tanto el nombre de la red como la contraseña. Esto es vital, sobre todo si alguno de los dos tiene espacios en blanco.
+## Usando nmtui
+Tambien puedes usar otra herramienta **NetworkManager TUI**. Una vez que estés conectado por ssh, usa el comando `sudo nmtui`, esto abrirá una interfaz gráfica con la que podrás configurar la reed que desees.
 
-# Configuración manual
+# Configuración manual de usuario
 ___
 
 Si el Imager es incapaz de asignar los valores de configuracion avanzada, es necesario hacerlo de forma manual.
 
 Una vez que el Imager termine de flashear (aunque no haya aplicado la configuración), retira y vuelve a insertar la tarjeta SD en tu computadora. Te aparecerá una partición nueva llamada `bootfs`.
 
-## Crear un usuario
+## Crear un usuario y contraseña
 ### Crear la contraseña
 Para crear la contraseña del usuario, no podemos usar texto plano, requerimos un hash; abre la terminal y ejecuta:
 
@@ -84,6 +91,7 @@ Te pedirá que escribas una contraseña (no se verá nada en la pantalla mientra
 
 ### Crear el archivo de usuario
 En la raíz de la partición `bootfs`, crea un archivo de texto llamado exactamente `userconf.txt`. Ábrelo y escribe el nombre de usuario que quieras, seguido de dos puntos (`:`), y luego pega el hash que copiaste. 
+
 >[!Warning] No dejes espacios.
 ``` Bash
 ro:$6$dfsfdskndndkcdscjsdkf kjdsnfsjk
@@ -137,3 +145,36 @@ sudo chmod 600 /media/ro/rootfs/etc/NetworkManager/system-connections/mi-red.nmc
 Abre la partición `bootfs`, haz clic derecho en un espacio vacío y crea un archivo nuevo. Nómbralo exactamente `ssh` (todo en minúsculas y asegúrate de que no tenga extensión `.txt`). Déjalo completamente vacío. Esto le indica al sistema que debe abrir el acceso remoto en el primer arranque.
 
 Una vez que apliques estas configuraciones, puedes expulsar la memoria SD, insertarla en tu Raspberry Pi Zero y conectarla a la corriente. Con esto, leerá la configuración de forma nativa y se conectará a tu Wi-Fi.
+
+# Conexión por cable serial
+---
+TBD
+
+# Crear SSH key
+Una vez que tengas lista la configuración de la Rasp y puedas acceder por ssh desde otra computadora, ahora puedes crear una llave cifrada, así podrás acceder fácilmente a la placa:
+
+Primero desde tu computadora, genera las SSH keys
+``` Bash
+ssh-keygen -t ed25519 -f ~/.ssh/id_raspberry
+```
+
+Un prompt aparecerá preguntando si quieres ingresar un **passphrase**:
+- Si quieres no ingresar ninguna contraseña cada que te conectes solo presiona **enter**.
+- Si ingresas una **passphrase** esta sera encriptada y cada vez que trates de conectarte tendrás que usar esta contraseña en lugar de la de la rasp
+
+Al finalizar se crearán los archivos:
+- `~/.ssh/id_raspberry` (Private key)
+- `~/.ssh/id_raspberry.pub` (Public key)
+
+Para instalar tu lleva publica en la placa solo debes de correr el comando desde la terminal:
+``` Bash
+# Or using the Pi's actual IP address:
+ssh-copy-id ro@192.xxx.x.xx
+```
+
+ >[!Note] Reemplazando los valores de **ro** por el usuario y **192.xxx...** por la dirección IP si es necesario.
+ 
+ La terminal te pedirá la contraseña de la placa para el usuario que escribiste una ultima vez.
+ Después leera automaticamente la llave públcia y copiara la llave en `/home/ro/.ssh/authorized_keys`  
+ 
+ 

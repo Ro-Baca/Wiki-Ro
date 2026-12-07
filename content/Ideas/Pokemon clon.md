@@ -3,6 +3,7 @@ title: Pokemon Clon
 tags:
   - Idea
   - videojuego
+draft: true
 ---
 ## Concepto
 ---

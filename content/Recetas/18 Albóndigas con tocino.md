@@ -23,7 +23,6 @@ Porciones: **4**
 - 1/2 cucharadita de sal con cebolla en polvo
 - 3 cucharadas de pan molido
 - 2 cucharadas de aceite de maiz
-
 # Preparación
 ---
 1. Frie y pica el tocino.
@@ -36,9 +35,6 @@ Porciones: **4**
 8. Forma las albondigas con las manos.
 9. Calienta el aceite y fríelas por ambos lados.
 10. Vierte lo que licuaste y cocina por 10 minutos o hasta que hierva, moviendo ocacionalmente.
-
 >[!tip]  Mezcla la carne con arroz hervido para hacerla rendir.
-
 >[!tip]  Rellena con huevo duro o queso cortado en cubos.
-
 

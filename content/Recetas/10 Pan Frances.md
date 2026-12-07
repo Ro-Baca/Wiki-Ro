@@ -18,10 +18,7 @@ Porciones: **4**
 - 1/2 barra de mantequilla (45 g)
 - 8 rebanadas de pan integral
 - 1 envase de leche condensada
-
-
 >[!Note] La vainilla da un sabor rico a los alimentos sin agregar calorías.
-
 # Preparación
 ---
 1. Calienta el agua con el azúcar y las frambuesas a fuego medio por 10 minutos, moviendo ocacionalmente.
@@ -30,6 +27,5 @@ Porciones: **4**
 4. Sumerge las rebanadas de pan en la mezcla anterior.
 5. Calienta la mantequilla y cocínalas por ambos lados hasta que doren
 6. Sirve, decora con las frambuesas y la leche condensada.
-
 >[!Note] Sumerge las rebanadas de pan sólo unos segundos antes de cocinarlas en el sartén, así evitaras que se deshagan.
 

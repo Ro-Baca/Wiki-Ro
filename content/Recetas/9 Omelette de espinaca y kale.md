@@ -25,7 +25,6 @@ Porciones: **4**
 - 100 g de queso mozzarella
 
 >[!Note] Para conservar el queso mozzarella en buenas condiciones, mantenlo sumergido en el suero de su empaqueoriginal, el cual no puede sustituirse con agua.
-
 # Preparación
 ---
 ## Salsa de queso

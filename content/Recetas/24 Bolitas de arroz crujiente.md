@@ -18,9 +18,7 @@ Porciones: **20 piezas**
 - Aceite de maiz para freir
 - 1/2 taza de azúcar
 - 2 cucharaditas de canela molida
-
 >[!note]  Puedes agregar nuez picada para darle un sabor difderente. 
-
 # Preparación
 ---
 1. Calienta el agua, agrega el arroz con la raja de canela y cocina por 20 minutos o hasta que el arroz esté tierno; retira la raja de canela.

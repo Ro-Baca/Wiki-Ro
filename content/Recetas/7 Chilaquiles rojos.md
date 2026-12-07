@@ -20,16 +20,13 @@ Porciones: **4**
 - 1/2 cebolla morada, picada finamente
 - 1 paquete de queso panela rallado (200 g)
 -  1 envase de media crema refrigerada (190 g)
-
 # Preparación
 ---
 ## Salsa
 1. Licúa los chiles de arbol con los jitomates, el puré, el agua y el consomé.
 2. Calienta el aceite y vierte lo licuado.
 3. Cocina por 10 minutos o hasta que espese ligeramente.
-
 >[!Note] Los chilaquiles pueden prepararse con otros tipos de salsa, aqui hay mas [[6 Salsa de chilaquiles]]
-
 ## Totopos
 1. Sirve los totopos.
 2. Baña con la salsa.

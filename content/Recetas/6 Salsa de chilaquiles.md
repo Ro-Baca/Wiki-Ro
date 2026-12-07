@@ -16,13 +16,11 @@ draft: false
 - 1 1/2 tazas de agua
 - 8 ramas de **cilantro**
 - 1 cucharada de aceite
-
 ## Preparación
 1. Licuar el tomate con el chile serrano, el ajo, la cebolla, el consomé, el agua y el cilantro.
 2. Calienta el aceite.
 3. Vierte la mezcla licuada.
 4. Cocina hasta que espese ligeramente, moviendo ocasionalmente.
-
 # Salsa de chicarron
 ---
 ## Ingredientes 
@@ -34,14 +32,12 @@ draft: false
 - 2 cubos de consome
 - 1.5 litros de agua
 - 500 g de **chicharron prensado** cortado en trozos pequeños
-
 ## Preparación
 1. Licuar los chiles con los jitomates, la cebolla, el ajo, el consomé, y 1 taza de agua.
 2. Cuela la mezcla.
 3. Frie el chicharron hasta que dore ligeramente.
 4. Vierte la mezcla licuada con lo que resta del agua.
 5. Cocina hasta que hierva, moviendo constantemente.
-
 # Salsa tatemada
 ---
 ## Ingredientes 
@@ -53,13 +49,11 @@ draft: false
 - 1 cucharada de sal con cebolla en polvo
 - 1 taza de agua
 - 1 cucharada de aceite
-
 ## Preparación
 1. Licuar el jitomate con el chile serrano, el ajo, la cebolla, el consomé, la sal con ajo y el agua.
 2. Calienta el aceite.
 3. Vierte la mezcla licuada.
 4. calienta por unos minutos.
-
 # Salsa Charra
 ---
 ## Ingredientes 
@@ -74,7 +68,6 @@ draft: false
 - 1/2 cucharada de consome de pollo en polvo
 - 1 lata de carnation clavel
 - 2 ramas de epazote
-
 ## Preparación
 1. Frie el chorizo con el tocino, las salchichas, la cebolla hasta que dore ligeramente.
 2. Añade el ajo y cocina por 1 minuto más; retira el exceso de grasa.

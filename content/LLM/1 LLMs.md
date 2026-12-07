@@ -3,6 +3,7 @@ title: LLMs
 tags:
   - software
 noteOrder: "1"
+draft: false
 ---
 # ¿Qué es?
 Un **Large Lenguaje Model** son modelos de [aprendizaje profundo](https://azure.microsoft.com/es-es/resources/cloud-computing-dictionary/what-is-deep-learning/) entrenados con cantidades inmensas de datos. Diseñados para entender y generar lenguaje natural o textos que asemejen el comportamiento humano.

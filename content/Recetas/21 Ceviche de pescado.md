@@ -18,7 +18,6 @@ Porciones: **4**
 - 1 cucharadita de sal con ajo en polvo
 - 4 filetes de pescado **cortados en cubos**
 - 1 paquete de galletas saladas (186 g)
-
 # Preparación
 ---
 - Corta los jitomates, el cilantro y la cebolla.
@@ -29,4 +28,3 @@ Porciones: **4**
 - Sirve y acompaña con galletas.
 
 >[!tip]  Si lo prefieres, puedes cocinar el pescado con un poco de agua, hojas de laurel, tomillo, ajo y cebolla; antes de preparar el ceviche.
-

@@ -4,4 +4,5 @@ tags:
   - Impresion
   - software
 noteOrder:
+draft: true
 ---

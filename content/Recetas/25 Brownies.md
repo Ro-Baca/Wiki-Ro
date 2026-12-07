@@ -20,7 +20,6 @@ Porciones: **8**
 - 6 hojas de menta **desinfectada**
 - Papel encerado
 - Horno precalentado a 180º C
-
 # Preparación
 ---
 - Funde la mantequilla.

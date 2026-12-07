@@ -13,9 +13,7 @@ Porciones: **4**
 - 1 taza de jitomates cherry, **cortados a la mitad**
 - 1/4 taza de granos de elote amarillo
 - 1/4 pieza de cebolla, **fileteada**
-
 >[!Note] Al comprar calabacitas, elige las que sean firmes, con piel lisa y de color verde prillante.
-
 # Preparación
 ---
 1. Corta las calabazas a la mitad.

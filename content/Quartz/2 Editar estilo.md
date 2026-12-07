@@ -1,6 +1,6 @@
 ---
 title: Editar estilo
-draft: false
+draft: true
 tags:
   - Quartz
 noteOrder: "2"

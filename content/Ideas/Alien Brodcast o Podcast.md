@@ -3,6 +3,7 @@ title: Alien Brodcast / Podcast
 tags:
   - Idea
   - videojuego
+draft: true
 ---
 
 

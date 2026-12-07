@@ -37,6 +37,4 @@ Porciones: **4**
 ## Dip
 1. Caliente el aceite y frie la cebolla con el poro.
 2. Licúa la preparación anterior con el laurel, la sal, los ajos y la carnation.
-
 >[!tip]  Para rostizar los ajos: hornéalos por 30 minutos envueltos en papel aluminio con un poco de aceite de oliva.
-
