@@ -59,11 +59,10 @@ Whit this the research objective is to:
 	Develop an autonomous bipedal social robot prototype, based on the Open Duck Mini v2 platform, that recognizes its user’s voice and visual presence, maintains a continuous internal emotional state and expresses that state through RL whole-body locomotion and upper-body behaviors.
 
 In order to achieve this the following objectives need to be meet:
-1. Construct and calibrate the 14-DoF bipedal  robot based on the Open Duck Mini v2 platform.
-2. Implement a co-processing pipeline where the onboard Raspberry Pi Zero 2W executes the real-time RL control loop while an edge coprocessor executes multimodal perception and affective modeling.
-3. Develop a perception module that extracts vocal speaker characteristics to distinguish the registered user's vocal features (pitch, energy, speaking rate) and camera-based user tracking.
-4. Formulate a continuous dynamical affect model that shifts the robot's baseline mood and reactivity based on the cumulative history of user interactions.
-5. Generate multiple emotionally distinct reference gaits and train an emotion-conditioned locomotion policy that takes the emotional parameters alongside velocity commands as policy inputs, coordinated with upper-body animations and generative vocalizations.
+1.  Construct the Open Duck Mini v2 platform.
+2. Formulate a continuous dynamical affect model that shifts the robot's baseline mood and reactivity.
+3. Implement a co-processing pipeline for edge computing parallel perception and affective modeling.
+4. Generate emotional gaits and train an emotion-conditioned locomotion policy that takes the emotional parameters alongside velocity commands as policy inputs, coordinated with upper-body animations and generative vocalizations.
 
 ==🔴Target phones for UDP comunication
 
@@ -116,6 +115,10 @@ Participants register their voice and interact across structured scenarios (call
 
 - M5: User study for Emotion Legibility and Caregiver Bonding.
 
-nmcli connection delete ethernet
-nmcli connection add type ethernet
-nmcli connection up pi-usb
+Archivo de Video Crudo (Hardware vs. Simulación): Graba todas tus pruebas de marcha en cámara fija con buena iluminación. Los revisores de robótica (especialmente en IROS, ICRA y CoRL) rechazan artículos si el video no muestra claramente que el robot opera de forma autónoma y sin cables de soporte ocultos.
+
+Métricas de Sim-to-Real: Registra gráficas comparativas entre la trayectoria comandada en MuJoCo y la lectura real de posición/corriente de los servomotores seriales (error de seguimiento, consumo energético, tasa de caídas y recuperación ante perturbaciones).
+
+Aprobación Ética de tu Universidad (IRB): Si planeas enviar a RO-MAN, HRI o ICSR con pruebas donde participantes humanos interactúan con el robot y responden cuestionarios (como Godspeed o SAM), tramita el permiso del comité de ética de tu universidad con al menos 1 o 2 meses de anticipación; sin ese número de aprobación no podrás publicar datos con humanos.
+
+Plantillas LaTeX listas en Overleaf: Ten preconfiguradas dos plantillas base: IEEEtran (cubre IROS, ICRA, RO-MAN y Humanoids con cambios mínimos) y Springer LNCS / ACM para los foros puramente sociales.
