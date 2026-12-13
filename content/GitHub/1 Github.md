@@ -23,12 +23,6 @@ GitHub funciona mediante *Snapshots*. En lugar de guardar diferentes archivos co
 ## Estructura
 - **Repositorio (Repo):** Es la carpeta de tu proyecto. Pero no es una carpeta normal; contiene una carpeta oculta (.git) que registra cada cambio que haces.
 
-- **Repo Local vs. Repo Remoto:**
-	- **Local:** El código que está físicamente en tu computadora.
-	- **Remoto:** El código que está en los servidores de GitHub.
-
-- **Directorio de Trabajo:** Los archivos que estás editando actualmente en tu editor.
-
 ## Flujo
 - **Modified:** Hay cambios en tus archivos pero aún no los has guardado en la base de datos de Git.
 
